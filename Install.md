@@ -1,5 +1,5 @@
 # Install GlassesJS
-Installing GlassesJS is as easy as just downloading it and installing its package.
+Installing GlassesJS is as easy as just downloading it and installing its packages.
 
 To do so clone all the project wherever in your server then use the command below to install packages.
 
