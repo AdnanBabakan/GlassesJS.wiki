@@ -16,4 +16,6 @@ sudo npm install
 
 By now you have finished installing GlassesJS.
 
+Before going any further visit [Dictionary](https://github.com/AdnanBabakan/GlassesJS/wiki/Dictionary) to understand some short words or references.
+
 Next you'll config your server and customize it using ```config.config``` file.
