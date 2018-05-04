@@ -26,3 +26,28 @@ The ```default.sjs``` file can be loaded just by entering your server address/ip
 
 The ```picture.jpg``` file which is in ```acc``` folder can be access by: ```[ADDRESS/IP]/acc/picture.jpg```
 
+Files are served dynamically which means every change you make to your files in public_html (CA) are live an there is no need to restart the server.
+
+# Server Side JavaScript Tag
+What ever you code in a SJS file will be same as if it is an HTML file except of some codes that will help you run your codes server side which won't be visible in browser since they has been processed back in the server.
+
+The main syntax of SJS codes are like HTML script tag with a little difference.
+```html
+<script run>
+    echo("Hello Word");
+</script>
+```
+The upper code will show a simple string of "Hello Word". It's just a simple JavaScript syntax but using a "run" attribute in it's tag.
+
+Also you can have your codes between ```<%run``` and ```%>``` which the upper code using these codes will look live below:
+```
+<%run
+    echo("Hello Word");
+%>
+```
+
+Some functions are built-in and they are not native JavaScript functions, also GJS will help you with some cases using a new syntax.
+
+_**Caution: Only codes between ```<script run></script>``` and ```<%run %>``` in a SJS file will be handled back in the server and other JavaScript codes will be shown in browser since it has be sent along with HTTP respond.**_
+
+Now that you know how to write your server codes in SJS files head to the next page to see other tools that GJS provies you.
