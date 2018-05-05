@@ -32,6 +32,8 @@ Row | Flag | Description
 3 | ```boolean``` | Will return the value as a boolean type.
 4 | ```undefined``` / ```null``` | Will return undefined and the function won't have any returning value.
 
+If you define a wrong flag the return value's type will be the same as if native JavaScript evaluated it.
+
 ## Leveling functions
 This feature is inspired by Hacklang of Facebook.
 
