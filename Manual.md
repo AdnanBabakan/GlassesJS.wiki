@@ -48,6 +48,6 @@ Also you can have your codes between ```<%run``` and ```%>``` which the upper co
 
 Some functions are built-in and they are not native JavaScript functions, also GJS will help you with some cases using a new syntax.
 
-_**Caution: Only codes between ```<script run></script>``` and ```<%run %>``` in a SJS file will be handled back in the server and other JavaScript codes will be shown in browser since it has be sent along with HTTP respond.**_
+_**Caution: Only codes between ```<script run></script>``` and ```<%run %>``` in a SJS file will be handled back in the server and other JavaScript codes will be shown in browser since it has been sent along with HTTP respond.**_
 
 Now that you know how to write your server codes in SJS files head to the next page to see other tools that GJS provies you.
