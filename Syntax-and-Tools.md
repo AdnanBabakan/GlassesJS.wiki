@@ -21,7 +21,7 @@ The function ```test()``` will return number 12 as an string which can't be incl
     echo(test() + 4);
 </script>
 ```
-So the code below will show number 124 and not 16.
+So this code will show number 124 and not 16.
 
 Flags are listed below:
 
