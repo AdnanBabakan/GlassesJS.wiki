@@ -38,4 +38,4 @@ Options List:
 
 Your config.config file can be empty and the default values will be used to serve your web app.
 
-**_Make sure that you have set ```SecretKey```, this option will be used to encode your IPVARs which sill be spoken about later on._**
+**_Make sure that you have set ```SecretKey```, this option will be used to encode your IPVARs which will be spoken about later on._**
